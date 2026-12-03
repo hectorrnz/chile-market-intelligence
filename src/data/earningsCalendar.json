@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "asOf": "2026-12-02T10:15:06.730Z",
+  "asOf": "2026-12-03T14:35:14.322Z",
   "source": "Comisión para el Mercado Financiero (CMF)",
   "events": [
     {
@@ -361,6 +361,11 @@
     {
       "ticker": "PARAUCO",
       "reportDate": "2027-01-28",
+      "period": "Annual"
+    },
+    {
+      "ticker": "CHILE",
+      "reportDate": "2027-02-02",
       "period": "Annual"
     },
     {
