@@ -79,11 +79,11 @@
   {
     "sector": "Telecom",
     "dayChangePct": 0.0,
-    "ytdChangePct": -23.2,
-    "numberOfStocks": 1,
-    "topContributor": "SONDA",
+    "ytdChangePct": 3.6,
+    "numberOfStocks": 2,
+    "topContributor": "ENTEL",
     "topContributorPct": 0.0,
-    "worstContributor": "SONDA",
+    "worstContributor": "ENTEL",
     "worstContributorPct": 0.0,
     "lastUpdated": "2026-12-11"
   },

@@ -381,7 +381,7 @@
     "pe": 24.8,
     "evEbitda": 5.2,
     "dividendYield": 2.2,
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-11",
     "source": "yfinance / Yahoo Finance",
     "peFwd": 23.2,
     "psFwd": 2.8,
@@ -415,7 +415,7 @@
   },
   {
     "ticker": "ANDINA-B",
-    "price": 4910.0,
+    "price": 4853.9,
     "currency": "CLP",
     "dayChangePct": 0.0,
     "ytdChangePct": 23.66,
