@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "asOf": "2026-12-19T16:36:04.743Z",
+  "asOf": "2026-12-21T20:51:08.547Z",
   "source": "Comisión para el Mercado Financiero (CMF)",
   "events": [
     {
@@ -387,6 +387,21 @@
       "ticker": "VAPORES",
       "reportDate": "2027-03-24",
       "period": "Annual"
+    },
+    {
+      "ticker": "CHILE",
+      "reportDate": "2027-04-30",
+      "period": "Q1"
+    },
+    {
+      "ticker": "CHILE",
+      "reportDate": "2027-07-30",
+      "period": "Q2"
+    },
+    {
+      "ticker": "CHILE",
+      "reportDate": "2027-10-29",
+      "period": "Q3"
     }
   ],
   "missingTickers": [
