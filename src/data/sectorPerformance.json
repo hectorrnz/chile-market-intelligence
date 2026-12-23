@@ -8,7 +8,7 @@
     "topContributorPct": -0.38,
     "worstContributor": "BSANTANDER",
     "worstContributorPct": -1.69,
-    "lastUpdated": "2026-12-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "sector": "Retail",
@@ -19,7 +19,7 @@
     "topContributorPct": 0.0,
     "worstContributor": "CENCOSUD",
     "worstContributorPct": -6.75,
-    "lastUpdated": "2026-12-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "sector": "Utilities",
@@ -30,7 +30,7 @@
     "topContributorPct": 5.63,
     "worstContributor": "ENELCHILE",
     "worstContributorPct": -3.57,
-    "lastUpdated": "2026-12-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "sector": "Mining / Lithium",
@@ -41,7 +41,7 @@
     "topContributorPct": 0.08,
     "worstContributor": "CAP",
     "worstContributorPct": -6.74,
-    "lastUpdated": "2026-12-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "sector": "Pulp & Forestry",
@@ -52,18 +52,18 @@
     "topContributorPct": -2.06,
     "worstContributor": "CMPC",
     "worstContributorPct": -2.06,
-    "lastUpdated": "2026-12-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "sector": "Industrials",
-    "dayChangePct": -0.1,
-    "ytdChangePct": 3.8,
-    "numberOfStocks": 2,
-    "topContributor": "VAPORES",
-    "topContributorPct": 1.22,
+    "dayChangePct": -1.42,
+    "ytdChangePct": -10.2,
+    "numberOfStocks": 1,
+    "topContributor": "COPEC",
+    "topContributorPct": -1.42,
     "worstContributor": "COPEC",
     "worstContributorPct": -1.42,
-    "lastUpdated": "2026-12-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "sector": "Real Estate / Malls",
@@ -74,7 +74,7 @@
     "topContributorPct": -1.82,
     "worstContributor": "MALLPLAZA",
     "worstContributorPct": -3.06,
-    "lastUpdated": "2026-12-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "sector": "Telecom",
@@ -85,7 +85,7 @@
     "topContributorPct": 2.15,
     "worstContributor": "SONDA",
     "worstContributorPct": -2.0,
-    "lastUpdated": "2026-12-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "sector": "Consumer",
@@ -96,18 +96,18 @@
     "topContributorPct": 0.0,
     "worstContributor": "CCU",
     "worstContributorPct": -3.97,
-    "lastUpdated": "2026-12-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "sector": "Healthcare",
-    "dayChangePct": -5.82,
-    "ytdChangePct": -31.3,
+    "dayChangePct": -4.0,
+    "ytdChangePct": -29.9,
     "numberOfStocks": 1,
     "topContributor": "LAS-CONDES",
-    "topContributorPct": -5.82,
+    "topContributorPct": -4.0,
     "worstContributor": "LAS-CONDES",
-    "worstContributorPct": -5.82,
-    "lastUpdated": "2026-12-22"
+    "worstContributorPct": -4.0,
+    "lastUpdated": "2026-12-23"
   },
   {
     "sector": "Transport / Airlines",
@@ -118,6 +118,6 @@
     "topContributorPct": -0.31,
     "worstContributor": "LTM",
     "worstContributorPct": -0.31,
-    "lastUpdated": "2026-12-22"
+    "lastUpdated": "2026-12-23"
   }
 ]
