@@ -21,7 +21,7 @@
     "currency": "USD",
     "dayChangePct": 0.71,
     "ytdChangePct": 8.35,
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "yfinance / Yahoo Finance",
     "yearStartClose": 6858.47
   },
@@ -34,7 +34,7 @@
     "currency": "BRL",
     "dayChangePct": 0.63,
     "ytdChangePct": 4.02,
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "yfinance / Yahoo Finance",
     "yearStartClose": 160539.0
   },
@@ -47,7 +47,7 @@
     "currency": "MXN",
     "dayChangePct": 0.07,
     "ytdChangePct": 10.41,
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "yfinance / Yahoo Finance",
     "yearStartClose": 64141.36
   },
@@ -73,7 +73,7 @@
     "currency": "USD",
     "dayChangePct": 0.5,
     "ytdChangePct": 4.5,
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "yfinance / Yahoo Finance",
     "yearStartClose": 70.93
   },
@@ -86,7 +86,7 @@
     "currency": "EUR",
     "dayChangePct": 0.25,
     "ytdChangePct": 5.63,
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "yfinance / Yahoo Finance",
     "yearStartClose": 5923.69
   },
@@ -99,7 +99,7 @@
     "currency": "GBP",
     "dayChangePct": 0.28,
     "ytdChangePct": 9.92,
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "yfinance / Yahoo Finance",
     "yearStartClose": 9951.1
   },
@@ -112,7 +112,7 @@
     "currency": "JPY",
     "dayChangePct": 0.7,
     "ytdChangePct": 16.94,
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "yfinance / Yahoo Finance",
     "yearStartClose": 51832.8
   },
@@ -125,7 +125,7 @@
     "currency": "HKD",
     "dayChangePct": 0.46,
     "ytdChangePct": -13.82,
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "yfinance / Yahoo Finance",
     "yearStartClose": 26338.47
   },
@@ -138,7 +138,7 @@
     "currency": "KRW",
     "dayChangePct": 0.44,
     "ytdChangePct": 21.74,
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "yfinance / Yahoo Finance",
     "yearStartClose": 4309.63
   }
