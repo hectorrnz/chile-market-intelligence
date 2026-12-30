@@ -8,7 +8,7 @@
     "topContributorPct": 1.3,
     "worstContributor": "CHILE",
     "worstContributorPct": -0.69,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   {
     "sector": "Retail",
@@ -19,7 +19,7 @@
     "topContributorPct": -0.33,
     "worstContributor": "CENCOSUD",
     "worstContributorPct": -9.62,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   {
     "sector": "Utilities",
@@ -30,7 +30,7 @@
     "topContributorPct": 2.63,
     "worstContributor": "ENELCHILE",
     "worstContributorPct": -2.86,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   {
     "sector": "Mining / Lithium",
@@ -41,7 +41,7 @@
     "topContributorPct": -2.46,
     "worstContributor": "CAP",
     "worstContributorPct": -9.62,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   {
     "sector": "Pulp & Forestry",
@@ -52,7 +52,7 @@
     "topContributorPct": -1.62,
     "worstContributor": "CMPC",
     "worstContributorPct": -1.62,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   {
     "sector": "Industrials",
@@ -63,7 +63,7 @@
     "topContributorPct": 1.26,
     "worstContributor": "COPEC",
     "worstContributorPct": 0.46,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   {
     "sector": "Real Estate / Malls",
@@ -74,7 +74,7 @@
     "topContributorPct": -0.12,
     "worstContributor": "PARAUCO",
     "worstContributorPct": -3.08,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   {
     "sector": "Telecom",
@@ -85,7 +85,7 @@
     "topContributorPct": 3.56,
     "worstContributor": "SONDA",
     "worstContributorPct": -0.36,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   {
     "sector": "Consumer",
@@ -96,7 +96,7 @@
     "topContributorPct": 1.12,
     "worstContributor": "CCU",
     "worstContributorPct": -3.38,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   {
     "sector": "Healthcare",
@@ -107,7 +107,7 @@
     "topContributorPct": -5.82,
     "worstContributor": "LAS-CONDES",
     "worstContributorPct": -5.82,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   {
     "sector": "Transport / Airlines",
@@ -118,6 +118,6 @@
     "topContributorPct": -0.12,
     "worstContributor": "LTM",
     "worstContributorPct": -0.12,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   }
 ]
