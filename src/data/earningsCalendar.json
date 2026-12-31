@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "asOf": "2026-12-30T19:06:26.765Z",
+  "asOf": "2026-12-31T19:34:08.533Z",
   "source": "Comisión para el Mercado Financiero (CMF)",
   "events": [
     {
@@ -381,6 +381,16 @@
     {
       "ticker": "CHILE",
       "reportDate": "2027-02-02",
+      "period": "Annual"
+    },
+    {
+      "ticker": "LTM",
+      "reportDate": "2027-02-02",
+      "period": "Annual"
+    },
+    {
+      "ticker": "CENCOSUD",
+      "reportDate": "2027-02-04",
       "period": "Annual"
     },
     {
